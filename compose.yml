@@ -1,6 +1,6 @@
 services:
   php:
-    image: serversideup/php:8.5-fpm-nginx
+    build: .
     ports:
       - 8080:8080
     volumes:

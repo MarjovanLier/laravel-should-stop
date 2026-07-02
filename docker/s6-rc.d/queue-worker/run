@@ -1,0 +1,2 @@
+#!/bin/sh
+exec php /var/www/html/artisan queue:work --sleep=1 --no-interaction
